@@ -1,4 +1,4 @@
-*** The most advanced AI chatbot assistant**. Effortlessly manage your to-do list with voice, text, or even image-based reminders – all backed by cutting-edge AI for fast, personalized responses. No more cluttered apps or missed deadlines. Stay organized with just a message, and let this smart assistant handle the rest!
+**The most advanced AI chatbot assistant**. Effortlessly manage your to-do list with voice, text, or even image-based reminders – all backed by cutting-edge AI for fast, personalized responses. No more cluttered apps or missed deadlines. Stay organized with just a message, and let this smart assistant handle the rest!
 
 ![image](https://github.com/user-attachments/assets/f1baf496-87de-4fd1-bd0d-3867f0b03c62)
 
